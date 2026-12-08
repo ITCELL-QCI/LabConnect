@@ -36,7 +36,7 @@
     "@labconnect/config": "workspace:*",
     "dependency-cruiser": "^18.9.0",
     "eslint": "catalog:",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "turbo": "^2.11.13",
     "typescript": "catalog:"
   }
